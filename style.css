@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+h2 {
+  padding-top: 3rem;
+}
+
+body {
+  font-family: 'Kosugi Maru', sans-serif;
+}
+
+p {
+  padding: 1rem;
+  box-sizing: border-box;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+p1 {
+  padding: 1rem;
+  box-sizing: border-box;
+  font-weight: bold;
+  color: #458348;
+}
+
+.spin {
+  padding: 1rem;
+  box-sizing: border-box;
+  font-weight: bold;
+  color: #454f0f;
+}
+
+.fade {
+  opacity: 0;
+}
+
+.color {
+  background-color: orange;
+}
+
+.line {
+  background-color: #0093E9;
+  width: 0;
+}
+
+.slide-in {
+  padding: 1rem;
+  box-sizing: border-box;
+  font-weight: bold;
+  color: rgb(154, 14, 14);
+  opacity: 0;
+}
